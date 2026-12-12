@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ruta del Oro de Caldas · FODESA</title>
+<meta name="description" content="Laboratorio Territorial para un Paisaje Cultural Minero Vivo en Marmato, Supía y Riosucio. Un proyecto de FODESA con la Fundación Aris Mining.">
+<meta property="og:title" content="Ruta del Oro de Caldas · FODESA">
+<meta property="og:image" content="https://fodesa.com.co/ro-hero.webp">
+<link rel="icon" href="favicon.png" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14294A;--navy2:#0D1C35;--verde:#5BA33B;--verde2:#7DC155;--oro:#C9962B;--oro2:#E7C46A;--gris:#5E6B7D;--linea:#E3E8EF;--crema:#FBF7EE;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:#14243D;line-height:1.6;background:#fff;overflow-x:hidden}
+h1,h2,h3,h4{font-family:Poppins,sans-serif;line-height:1.12;color:var(--navy)}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-family:Poppins;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--oro)}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
+.h2{font-size:clamp(1.9rem,3.8vw,3rem);margin:.8rem 0 1rem}
+.lead{color:var(--gris);font-size:1.1rem;max-width:62ch}
+section{padding:110px 0}
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(255,255,255,.95);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--linea)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:76px}
+.nav img{height:48px}
+.nav .lb{display:block}.nav .lc{display:none}
+header.solid .lb{display:none}header.solid .lc{display:block}
+.nav a.back{font-family:Poppins;font-weight:600;font-size:.9rem;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.4);padding:.55rem 1.1rem;border-radius:999px;transition:.25s}
+header.solid .nav a.back{color:var(--navy);border-color:var(--linea)}
+/* hero */
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;padding:0}
+.hero-bg{position:absolute;inset:0;background:url(ro-hero.webp) center/cover;transform:scale(1.1);animation:kb 24s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,28,53,.45),rgba(13,28,53,.2) 35%,rgba(13,28,53,.92))}
+.hero .wrap{position:relative;z-index:2;padding-top:140px;padding-bottom:70px}
+.hero .eyebrow{color:var(--oro2)}
+.hero h1{color:#fff;font-size:clamp(2.8rem,7vw,5.6rem);font-weight:800;letter-spacing:-.02em;margin:1rem 0 .6rem}
+.hero h1 span{background:linear-gradient(90deg,var(--oro2),var(--oro));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{font-size:clamp(1.05rem,1.7vw,1.35rem);color:rgba(255,255,255,.88);max-width:46ch}
+.pills{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.pills span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(8px);padding:.45rem 1rem;border-radius:999px;font-size:.88rem;font-weight:500}
+/* hallazgo */
+.hallazgo{background:var(--crema)}
+.hz{display:grid;grid-template-columns:1.1fr 1fr;gap:4rem;align-items:center}
+.cita{font-family:Poppins;font-weight:700;font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.2;color:var(--navy);border-left:5px solid var(--oro);padding-left:1.6rem}
+.cita small{display:block;font-family:Inter;font-weight:500;font-size:1rem;color:var(--gris);margin-top:1rem;line-height:1.6}
+.componentes{display:grid;gap:.8rem}
+.comp{display:grid;grid-template-columns:44px 1fr;gap:1rem;background:#fff;border-radius:16px;padding:1.1rem 1.3rem;border:1px solid #EFE6D2}
+.comp b{font-family:Poppins;color:var(--oro);font-size:1.1rem}
+.comp h4{font-size:1rem;margin-bottom:.15rem}
+.comp p{font-size:.9rem;color:var(--gris)}
+/* cifras */
+.cifras{background:var(--navy2);color:#fff;padding:80px 0}
+.cf{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.cf div{border-top:3px solid var(--oro);padding-top:1.2rem}
+.cf b{display:block;font-family:Poppins;font-size:clamp(2.2rem,4.4vw,3.4rem);font-weight:800;color:#fff;line-height:1}
+.cf span{color:rgba(255,255,255,.72);font-size:.95rem}
+.cf-nota{margin-top:2rem;font-size:.82rem;color:rgba(255,255,255,.55)}
+/* municipios */
+.munis{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem}
+.muni{position:relative;border-radius:22px;overflow:hidden;min-height:480px;display:flex;align-items:flex-end;color:#fff}
+.muni img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.muni:hover img{transform:scale(1.06)}
+.muni::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(13,28,53,.92))}
+.muni .t{position:relative;z-index:2;padding:1.8rem}
+.muni small{font-family:Poppins;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--oro2);font-weight:600}
+.muni h3{color:#fff;font-size:1.6rem;margin:.3rem 0 .5rem}
+.muni p{font-size:.94rem;color:rgba(255,255,255,.85)}
+/* oficios */
+.oficios{background:var(--crema)}
+.of{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem}
+.ofc{background:#fff;border-radius:22px;overflow:hidden;border:1px solid #EFE6D2;transition:.35s var(--ease)}
+.ofc:hover{transform:translateY(-6px);box-shadow:0 26px 50px -30px rgba(20,41,74,.45)}
+.ofc img{height:300px;width:100%;object-fit:cover}
+.ofc div{padding:1.5rem}
+.ofc h3{font-size:1.25rem;margin-bottom:.4rem}
+.ofc p{color:var(--gris);font-size:.95rem}
+/* ejes */
+.ejes{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;margin-top:3rem}
+.eje{border-radius:18px;padding:1.5rem 1.3rem;background:linear-gradient(170deg,#fff,var(--crema));border:1px solid #EFE6D2;position:relative;overflow:hidden}
+.eje::before{content:attr(data-n);position:absolute;right:.8rem;top:.2rem;font-family:Poppins;font-weight:800;font-size:3.2rem;color:rgba(201,150,43,.14)}
+.eje h4{font-size:1.05rem;margin-bottom:.5rem;color:var(--navy)}
+.eje p{font-size:.88rem;color:var(--gris)}
+.tema{margin-top:2.2rem;background:var(--navy);color:#fff;border-radius:18px;padding:1.6rem 2rem;font-family:Poppins;font-weight:600;font-size:clamp(1.05rem,1.6vw,1.3rem);line-height:1.4}
+.tema small{display:block;font-family:Inter;font-weight:500;font-size:.8rem;color:var(--oro2);letter-spacing:.14em;text-transform:uppercase;margin-bottom:.5rem}
+/* franja */
+.franja{height:320px;background:url(ro-franja.webp) center/cover;position:relative}
+.franja::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,28,53,.25),rgba(13,28,53,.05))}
+/* guiones */
+.gui{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;margin-top:3rem}
+.guion{border-radius:22px;border:1px solid var(--linea);padding:2rem;background:#fff}
+.guion small{font-family:Poppins;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--verde);font-weight:600}
+.guion h3{font-size:1.35rem;margin:.4rem 0 .6rem}
+.guion .msg{font-style:italic;color:var(--gris);margin-bottom:1.2rem;border-left:3px solid var(--oro);padding-left:.9rem}
+.parada{display:grid;grid-template-columns:70px 1fr;gap:.8rem;padding:.7rem 0;border-top:1px solid var(--linea);font-size:.94rem}
+.parada b{font-family:Poppins;font-size:.78rem;color:#fff;background:var(--navy);border-radius:999px;text-align:center;padding:.25rem 0;height:fit-content}
+.parada span strong{color:var(--navy)}
+.guion .dur{margin-top:1rem;font-size:.82rem;color:var(--gris)}
+.otros{margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.otros span{font-size:.85rem;background:var(--crema);border:1px solid #EFE6D2;padding:.4rem .85rem;border-radius:999px}
+.otros em{font-style:normal;font-size:.85rem;color:var(--gris);margin-right:.4rem}
+/* galeria */
+.galeria{background:var(--navy2);color:#fff}
+.galeria h2{color:#fff}.galeria .lead{color:rgba(255,255,255,.72)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:260px;grid-auto-flow:dense;gap:14px;margin-top:3rem}
+.gal figure{position:relative;border-radius:16px;overflow:hidden}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.gal figure:hover img{transform:scale(1.06)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:2rem 1rem .8rem;font-size:.84rem;font-weight:500;background:linear-gradient(transparent,rgba(13,28,53,.88))}
+.g-tall{grid-row:span 2}
+/* salvaguardas */
+.salv{display:grid;grid-template-columns:1fr 1.2fr;gap:4rem;align-items:start}
+.reglas{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.regla{border-radius:16px;border:1px solid var(--linea);padding:1.4rem;background:#fff}
+.regla h4{font-size:1rem;margin-bottom:.35rem}
+.regla p{font-size:.9rem;color:var(--gris)}
+.regla .ic{width:40px;height:40px;border-radius:12px;background:#F1F8EC;color:var(--verde);display:grid;place-items:center;margin-bottom:.8rem}
+/* cta */
+.cta{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;text-align:center;padding:100px 0}
+.cta h2{color:#fff;font-size:clamp(1.8rem,3.4vw,2.6rem);margin:.8rem 0 1rem}
+.cta p{color:rgba(255,255,255,.78);max-width:58ch;margin:0 auto 2rem}
+.btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:1rem 1.7rem;border-radius:999px;font-family:Poppins;font-weight:600;font-size:.95rem;text-decoration:none;transition:.25s}
+.btn-oro{background:var(--oro);color:var(--navy2)}.btn-oro:hover{background:var(--oro2)}
+.btn-v{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+.portal{display:inline-flex;gap:.6rem;align-items:center;margin-top:2.4rem;font-size:.9rem;color:rgba(255,255,255,.7)}
+.portal b{color:var(--oro2);font-family:Poppins}
+footer{background:#0A1629;color:rgba(255,255,255,.55);padding:36px 0;font-size:.85rem}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+footer img{height:50px}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+@media(max-width:1000px){.ejes{grid-template-columns:1fr 1fr}.cf{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr;grid-auto-rows:200px}}
+@media(max-width:860px){.hz,.salv,.gui{grid-template-columns:1fr;gap:2rem}.munis,.of{grid-template-columns:1fr}.muni{min-height:380px}section{padding:80px 0}}
+@media(max-width:560px){.wrap{padding:0 20px}.ejes,.reglas{grid-template-columns:1fr}.franja{height:200px}.nav img{height:42px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header id="top"><div class="wrap nav">
+  <a href="/"><img class="lb" src="logo-blanco.png" alt="FODESA"><img class="lc" src="logo.png" alt="FODESA"></a>
+  <a class="back" href="/">← Volver a FODESA</a>
+</div></header>
+
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="eyebrow">Proyecto destacado · Patrimonio y ecoturismo</span>
+    <h1>Ruta del Oro <span>de Caldas</span></h1>
+    <p class="sub">Laboratorio Territorial para un Paisaje Cultural Minero Vivo · Fase I</p>
+    <div class="pills"><span>Marmato</span><span>Supía y Guamal</span><span>Riosucio</span><span>Con la Fundación Aris Mining</span></div>
+  </div>
+</section>
+
+<section class="hallazgo">
+  <div class="wrap hz">
+    <div class="rv">
+      <span class="eyebrow">El hallazgo central</span>
+      <p class="cita" style="margin-top:1.2rem">El oro explica mucho más que la minería.
+        <small>Caminos, molinos, cocinas, fiestas, herramientas y formas de gobierno propio sostuvieron la extracción durante cinco siglos en el Alto Occidente de Caldas. Ahí está la Ruta.</small></p>
+    </div>
+    <div class="componentes rv d1">
+      <div class="comp"><b>01</b><div><h4>Atlas Patrimonial georreferenciado</h4><p>Inventario de activos tangibles e intangibles con ficha técnica, ubicación, fotografía y potencial interpretativo.</p></div></div>
+      <div class="comp"><b>02</b><div><h4>Narrativa madre y guiones interpretativos</h4><p>Relatos para recorrer el territorio, construidos con quienes lo habitan.</p></div></div>
+      <div class="comp"><b>03</b><div><h4>Talleres comunitarios</h4><p>Encuentros de co-creación con portadores, cocineras, artesanos y organizaciones locales.</p></div></div>
+      <div class="comp"><b>04</b><div><h4>Libro y micrositio</h4><p>Una publicación sobre la historia y la ruta del oro, y el portal www.rutadeloro.org.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cifras">
+  <div class="wrap">
+    <div class="cf">
+      <div class="rv"><b>64</b><span>fuentes documentales revisadas y codificadas</span></div>
+      <div class="rv d1"><b>9</b><span>días de campo en dos comisiones</span></div>
+      <div class="rv d2"><b>25+</b><span>personas y organizaciones contactadas</span></div>
+      <div class="rv d3"><b>78</b><span>registros en el Atlas de trabajo</span></div>
+    </div>
+    <p class="cf-nota">Avance del Hito 1 · octubre y noviembre de 2026. El Atlas se publica solo después de su validación con portadores y comité.</p>
+  </div>
+</section>
+
+<section id="territorio">
+  <div class="wrap">
+    <div class="rv" style="max-width:700px">
+      <span class="eyebrow">El territorio</span>
+      <h2 class="h2">Tres municipios, tres puertas de entrada</h2>
+      <p class="lead">Cada municipio cuenta una parte distinta de la misma historia.</p>
+    </div>
+    <div class="munis">
+      <article class="muni rv"><img src="ro-lamparas.webp" alt="Lámparas de carburo y cascos mineros" loading="lazy"><div class="t"><small>Marmato</small><h3>El paisaje del trabajo</h3><p>Cerro, molinos, bocaminas y orfebrería. La Casa Museo del Oro como espacio de mediación.</p></div></article>
+      <article class="muni rv d1"><img src="ro-guarapo.webp" alt="Guarapo junto al cañaduzal" loading="lazy"><div class="t"><small>Supía y Guamal</small><h3>El río, la libertad y el maíz</h3><p>Barequeo, memoria de la esclavización, panela, guarapo y la mazamorra de los mineros.</p></div></article>
+      <article class="muni rv d2"><img src="ro-riosucio.webp" alt="Máscara del Carnaval de Riosucio" loading="lazy"><div class="t"><small>Riosucio</small><h3>Dos plazas, un carnaval</h3><p>El pleito colonial por el sitio, el Carnaval, las cocinas de origen y el gobierno propio indígena.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="oficios">
+  <div class="wrap">
+    <div class="rv" style="max-width:700px">
+      <span class="eyebrow">Hallazgo de campo</span>
+      <h2 class="h2">Los oficios que hacen posible la minería</h2>
+    </div>
+    <div class="of">
+      <article class="ofc rv"><img src="ro-marmato.webp" alt="Batea de madera" loading="lazy"><div><h3>La batea</h3><p>Fabricada a mano en Supía con herramientas antiguas: honda o panda, une el bosque, el río y el oro.</p></div></article>
+      <article class="ofc rv d1"><img src="ro-cuchara.webp" alt="Cuchara de dos bocas en arcilla" loading="lazy"><div><h3>La cuchara de dos bocas</h3><p>Modelada en arcilla para el trabajo artesanal del oro. La memoria local recuerda decenas de familias alfareras.</p></div></article>
+      <article class="ofc rv d2"><img src="ro-panela.webp" alt="Panela recién elaborada" loading="lazy"><div><h3>La panela y el guarapo</h3><p>Daban energía a la jornada minera. Hoy familias paneleras producen y reciben visitantes.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="rv" style="max-width:720px">
+      <span class="eyebrow">Narrativa madre</span>
+      <h2 class="h2">Cinco ejes para contar el territorio</h2>
+    </div>
+    <div class="ejes">
+      <div class="eje rv" data-n="1"><h4>Oro y territorio</h4><p>El oro dibujó pueblos, caminos y linderos antes de ser riqueza.</p></div>
+      <div class="eje rv d1" data-n="2"><h4>Montaña y minería</h4><p>El cerro de Marmato, habitado y trabajado por cinco siglos.</p></div>
+      <div class="eje rv d2" data-n="3"><h4>Memorias del socavón</h4><p>Manos que rompieron roca, molieron y cocinaron para la jornada.</p></div>
+      <div class="eje rv d3" data-n="4"><h4>Patrimonio vivo</h4><p>El oro también es fiesta, máscara, filigrana y fogón.</p></div>
+      <div class="eje rv" data-n="5"><h4>Transición</h4><p>Vivir del oro de otras maneras: panela, caña, guianza y oficios.</p></div>
+    </div>
+    <div class="tema rv"><small>Tema central</small>«En el Alto Occidente de Caldas, el oro es el hilo que durante más de cinco siglos ha tejido pueblos, caminos, cocinas, fiestas y luchas por el territorio.»</div>
+  </div>
+</section>
+
+<div class="franja" aria-hidden="true"></div>
+
+<section>
+  <div class="wrap">
+    <div class="rv" style="max-width:720px">
+      <span class="eyebrow">Guiones interpretativos</span>
+      <h2 class="h2">Recorridos para vivir la Ruta</h2>
+      <p class="lead">Los primeros guiones piloto ya están redactados y en revisión con informantes clave.</p>
+    </div>
+    <div class="gui">
+      <article class="guion rv">
+        <small>Marmato</small>
+        <h3>«El oro y el patrimonio minero vivo»</h3>
+        <p class="msg">El oro que llevo puesto tiene detrás un cerro, un oficio y una comunidad que lo celebra.</p>
+        <div class="parada"><b>Inicio</b><span><strong>Bienvenida</strong> · ¿de dónde viene el oro que llevamos puesto?</span></div>
+        <div class="parada"><b>Parada</b><span><strong>Casa Museo del Oro</strong> · cinco siglos de encuentros en un cerro</span></div>
+        <div class="parada"><b>Parada</b><span><strong>La mina</strong> · el minero lee la roca</span></div>
+        <div class="parada"><b>Parada</b><span><strong>El molino</strong> · el ruido del molino es el pulso del pueblo</span></div>
+        <div class="parada"><b>Parada</b><span><strong>Camino real con fiambre</strong> · el oro que baja con el agua</span></div>
+        <div class="parada"><b>Cierre</b><span><strong>Taller de orfebrería</strong> · el metal se vuelve memoria</span></div>
+        <p class="dur">5 a 6 horas · variante corta de 3 horas · variante escolar «El viaje de una pepita».</p>
+      </article>
+      <article class="guion rv d1">
+        <small>Supía</small>
+        <h3>«El valle del encuentro, la panela y la herencia afro-indígena»</h3>
+        <p class="msg">La panela de mi café y la batea del río cuentan la misma historia de encuentro.</p>
+        <div class="parada"><b>Opcional</b><span><strong>Museo Agua Viva</strong> · el oro antes de la Conquista</span></div>
+        <div class="parada"><b>Parada</b><span><strong>Mirador</strong> · un valle de encuentro</span></div>
+        <div class="parada"><b>Parada</b><span><strong>Trapiche</strong> · la panela, energía de la minería</span></div>
+        <div class="parada"><b>Parada</b><span><strong>Taller de bateas</strong> · une el bosque, el río y el oro</span></div>
+        <div class="parada"><b>Cierre</b><span><strong>La mesa del encuentro</strong> · las tres raíces en la cocina</span></div>
+        <p class="dur">3,5 a 4,5 horas · variante escolar «La receta de la fuerza».</p>
+      </article>
+    </div>
+    <div class="otros rv"><em>En preparación:</em><span>San Juan rural · Marmato</span><span>Barequeo, mazamorra y romería · Guamal</span><span>Minería y arquitectura · Riosucio</span><span>Ancestralidad y paisaje · Riosucio</span><span>Identidad cultural · Riosucio</span></div>
+  </div>
+</section>
+
+<section class="galeria">
+  <div class="wrap">
+    <div class="rv" style="max-width:700px">
+      <span class="eyebrow" style="color:var(--oro2)">Registro de campo</span>
+      <h2 class="h2">Lo que vimos en el territorio</h2>
+      <p class="lead">Sabores, objetos, oficios y lugares que hacen parte del inventario en construcción.</p>
+    </div>
+    <div class="gal">
+      <figure class="g-tall rv"><img src="ro-maqueta.webp" alt="" loading="lazy"><figcaption>Maqueta de bocaminas y vagoneta</figcaption></figure>
+      <figure class="rv d1"><img src="ro-ceramica.webp" alt="" loading="lazy"><figcaption>Cerámica arqueológica en exhibición</figcaption></figure>
+      <figure class="rv d2"><img src="ro-mazamorra.webp" alt="" loading="lazy"><figcaption>Mazamorra servida con panela</figcaption></figure>
+      <figure class="g-tall rv d3"><img src="ro-parroquia.webp" alt="" loading="lazy"><figcaption>Parroquia Santa Bárbara</figcaption></figure>
+      <figure class="rv"><img src="ro-pirograbado.webp" alt="" loading="lazy"><figcaption>Pirograbado de la memoria familiar · Supía</figcaption></figure>
+      <figure class="rv d1"><img src="ro-cuajada.webp" alt="" loading="lazy"><figcaption>Cuajada con panela</figcaption></figure>
+      <figure class="rv d1"><img src="ro-guadua.webp" alt="" loading="lazy"><figcaption>Hospedaje en guadua · Bonafont</figcaption></figure>
+      <figure class="rv d2"><img src="ro-supia.webp" alt="" loading="lazy"><figcaption>Sabores de la tradición minera</figcaption></figure>
+      <figure class="g-tall rv d3"><img src="ro-cartilla.webp" alt="" loading="lazy"><figcaption>Cartilla «Alegría de comer» · Riosucio</figcaption></figure>
+      <figure class="g-tall rv"><img src="ro-lamparas.webp" alt="" loading="lazy"><figcaption>Lámparas de carburo y cascos mineros</figcaption></figure>
+      <figure class="rv d1"><img src="ro-guarapo.webp" alt="" loading="lazy"><figcaption>Guarapo junto al cañaduzal</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap salv">
+    <div class="rv">
+      <span class="eyebrow" style="color:var(--verde)">Salvaguardas</span>
+      <h2 class="h2">Reglas claras con las comunidades</h2>
+      <p class="lead">La participación depende de la confianza: las comunidades saben para qué sirve lo que comparten, pueden corregirlo y reciben los resultados.</p>
+    </div>
+    <div class="reglas">
+      <div class="regla rv"><div class="ic">✓</div><h4>Consentimiento previo e informado</h4><p>Los saberes tradicionales no se ceden; se documentan con autorización.</p></div>
+      <div class="regla rv d1"><div class="ic">✓</div><h4>Datos, imagen y voz autorizados</h4><p>Cada informante y participante autoriza el uso de su información.</p></div>
+      <div class="regla rv d2"><div class="ic">✓</div><h4>Sitios sensibles reservados</h4><p>Petroglifos, lavaderos y socavones no tienen ubicación pública.</p></div>
+      <div class="regla rv d3"><div class="ic">✓</div><h4>Validación antes de publicar</h4><p>Solo llega al portal lo que revisan portadores y comité.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--oro2);justify-content:center">Lo que viene</span>
+    <h2>Del inventario a una ruta que se recorre</h2>
+    <p>La siguiente fase busca activar la ruta turística, fortalecer a los operadores y portadores locales y replicar el modelo en otras subregiones mineras de Caldas.</p>
+    <div class="btns"><a class="btn btn-oro" href="/#contacto">Conversemos sobre la Ruta</a><a class="btn btn-v" href="/">Volver a FODESA</a></div>
+    <div class="portal">Portal de la Ruta, próximamente: <b>www.rutadeloro.org</b></div>
+  </div>
+</section>
+
+<footer><div class="wrap"><img src="logo-blanco.png" alt="FODESA"><span>© 2026 FODESA · Ruta del Oro de Caldas · Con la Fundación Aris Mining</span></div></footer>
+
+<script>
+const h=document.getElementById('top');addEventListener('scroll',()=>h.classList.toggle('solid',scrollY>40),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
