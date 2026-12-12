@@ -54,7 +54,7 @@ header.solid .nav{height:70px}
 header.solid .logo img{height:44px}
 .logo .l-blanco{display:block}.logo .l-color{display:none}
 header.solid .logo .l-blanco{display:none}header.solid .logo .l-color{display:block}
-.menu{display:flex;align-items:center;gap:2.1rem;list-style:none}
+.menu{display:flex;align-items:center;gap:1.5rem;list-style:none}
 .menu a{text-decoration:none;font-weight:500;font-size:.93rem;color:rgba(255,255,255,.88);transition:color .2s}
 .menu a:hover{color:#fff}
 header.solid .menu a{color:var(--gris)}
@@ -152,6 +152,23 @@ section{padding:120px 0;position:relative}
 .track img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
 .track figure:hover img{transform:scale(1.08)}
 @keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ===== DESTACADO ===== */
+.destacado{padding:0 0 120px;background:var(--fondo)}
+.dest{position:relative;border-radius:28px;overflow:hidden;min-height:440px;display:flex;align-items:flex-end;color:#fff;text-decoration:none;box-shadow:0 30px 70px -40px rgba(20,41,74,.6)}
+.dest-bg{position:absolute;inset:0;background:url(ro-hero.webp) center 40%/cover;transition:transform 1.2s var(--ease)}
+.dest:hover .dest-bg{transform:scale(1.05)}
+.dest::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(13,28,53,.94) 0%,rgba(13,28,53,.7) 45%,rgba(13,28,53,.1) 100%)}
+.dest-in{position:relative;z-index:2;padding:3.2rem;max-width:640px}
+.dest small{font-family:Poppins;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:#E7C46A;font-weight:600}
+.dest h2{color:#fff;font-size:clamp(2rem,4vw,3.2rem);margin:.7rem 0 .8rem}
+.dest h2 span{color:#E7C46A}
+.dest p{color:rgba(255,255,255,.85);margin-bottom:1.6rem}
+.dest .stats{display:flex;gap:2rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.dest .stats b{display:block;font-family:Poppins;font-size:1.7rem;color:#fff;line-height:1}
+.dest .stats span{font-size:.8rem;color:rgba(255,255,255,.7)}
+.dest .go{display:inline-flex;gap:.5rem;align-items:center;background:#C9962B;color:#0D1C35;font-family:Poppins;font-weight:600;padding:.9rem 1.5rem;border-radius:999px}
+@media(max-width:600px){.dest-in{padding:2rem 1.5rem}.dest{min-height:520px}}
 
 /* ===== PROCESO ===== */
 .proceso-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;position:relative;margin-top:3.6rem}
@@ -400,6 +417,7 @@ footer{background:#0A1629;color:rgba(255,255,255,.55);padding:44px 0;font-size:.
       <li><a href="#servicios">Servicios</a></li>
       <li><a href="#proceso">Cómo trabajamos</a></li>
       <li><a href="#campo">En campo</a></li>
+      <li><a href="ruta-del-oro.html">Ruta del Oro</a></li>
       <li><a href="#aliados">Aliados</a></li>
       <li><a href="#contacto" class="btn btn-verde">Contáctenos</a></li>
     </ul>
@@ -510,7 +528,7 @@ footer{background:#0A1629;color:rgba(255,255,255,.55);padding:44px 0;font-size:.
         <p>La sostenibilidad se construye con las comunidades: oportunidades económicas, participación y confianza institucional.</p>
         <div class="svc"><span class="k">2.1</span><div><h4>Turismo regenerativo y sostenible</h4><p>El turismo como herramienta de conservación e inclusión. Estructuramos productos con identidad territorial y oportunidad económica.</p><div class="chips"><span>Rutas ecoturísticas y culturales</span><span>Planes de carbono neutralidad</span><span>Gestión de recursos con FONTUR</span></div></div></div>
         <div class="svc"><span class="k">2.2</span><div><h4>Gobernanza y justicia ambiental</h4><p>Fortalecemos las capacidades institucionales y la participación ciudadana en las decisiones sobre el territorio.</p><div class="chips"><span>Formación para funcionarios y líderes</span><span>Pilotos de justicia restaurativa</span><span>Mecanismos de participación</span></div></div></div>
-        <div class="exp"><b>EXPERIENCIA FODESA</b>Ruta del Oro de Caldas: talleres comunitarios y producto turístico patrimonial en Marmato, Supía y Riosucio.</div>
+        <div class="exp"><b>EXPERIENCIA FODESA</b><a href="ruta-del-oro.html" style="color:inherit;font-weight:600">Ruta del Oro de Caldas</a>: talleres comunitarios y producto turístico patrimonial en Marmato, Supía y Riosucio.</div>
       </div>
     </div>
 
@@ -546,6 +564,22 @@ footer{background:#0A1629;color:rgba(255,255,255,.55);padding:44px 0;font-size:.
     <figure><img src="senderismo.webp" alt="Turismo de naturaleza"></figure>
     <figure><img src="reciclaje.webp" alt="Economía circular y reciclaje"></figure>
     <figure><img src="foro.webp" alt="Foro para el desarrollo sostenible"></figure>
+  </div>
+</section>
+
+<!-- DESTACADO -->
+<section class="destacado" aria-label="Proyecto destacado">
+  <div class="wrap">
+    <a class="dest rv" href="ruta-del-oro.html">
+      <div class="dest-bg" aria-hidden="true"></div>
+      <div class="dest-in">
+        <small>Proyecto destacado · Patrimonio y ecoturismo</small>
+        <h2>Ruta del Oro <span>de Caldas</span></h2>
+        <p>Un laboratorio territorial para un Paisaje Cultural Minero Vivo en Marmato, Supía y Riosucio, con la Fundación Aris Mining.</p>
+        <div class="stats"><div><b>3</b><span>municipios</span></div><div><b>78</b><span>registros en el Atlas</span></div><div><b>25+</b><span>voces del territorio</span></div></div>
+        <span class="go">Conozca la Ruta <span class="arrow">→</span></span>
+      </div>
+    </a>
   </div>
 </section>
 
@@ -774,7 +808,7 @@ footer{background:#0A1629;color:rgba(255,255,255,.55);padding:44px 0;font-size:.
 <footer>
   <div class="wrap foot">
     <img src="logo-blanco.png" alt="FODESA">
-    <nav><a href="#rol">Nosotros</a><a href="#servicios">Servicios</a><a href="experiencia.html">Nuestra experiencia</a><a href="#contacto">Contacto</a></nav>
+    <nav><a href="#rol">Nosotros</a><a href="#servicios">Servicios</a><a href="ruta-del-oro.html">Ruta del Oro</a><a href="experiencia.html">Nuestra experiencia</a><a href="#contacto">Contacto</a></nav>
     <span>© <span id="y"></span> FODESA · NIT 901.966.569-2</span>
   </div>
 </footer>
