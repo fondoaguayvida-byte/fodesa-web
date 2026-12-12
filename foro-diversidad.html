@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Foro Diversidad «Territorios que nos unen» · FODESA</title>
+<meta name="description" content="Foro Diversidad «Territorios que nos unen», 3 de diciembre de 2026 en el Teatro Los Fundadores de Manizales. Concejo de Manizales, Fundación Megavida y FODESA.">
+<meta property="og:image" content="https://fodesa.com.co/fd-hero.webp">
+<link rel="icon" href="favicon.png" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14294A;--navy2:#0D1C35;--verde:#5BA33B;--verde2:#7DC155;--azul:#2E86C1;--azul2:#5BB0E6;--mag:#C2408F;--nar:#F08A24;--gris:#5E6B7D;--linea:#E3E8EF;--fondo:#F4F7FA;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:#14243D;line-height:1.6;background:#fff;overflow-x:hidden}
+h1,h2,h3,h4{font-family:Poppins,sans-serif;line-height:1.12;color:var(--navy)}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-family:Poppins;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--mag)}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
+.h2{font-size:clamp(1.9rem,3.8vw,3rem);margin:.8rem 0 1rem}
+.lead{color:var(--gris);font-size:1.1rem;max-width:62ch}
+section{padding:110px 0}
+.arcoiris{height:6px;background:linear-gradient(90deg,var(--mag),var(--nar),#F2C230,var(--verde),var(--azul),#6C4FC2)}
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(255,255,255,.95);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--linea)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:76px}
+.nav img{height:48px}
+.lb{display:block}.lc{display:none}header.solid .lb{display:none}header.solid .lc{display:block}
+.back{font-family:Poppins;font-weight:600;font-size:.9rem;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.4);padding:.55rem 1.1rem;border-radius:999px}
+header.solid .back{color:var(--navy);border-color:var(--linea)}
+.hero{position:relative;min-height:90vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;padding:0}
+.hero-bg{position:absolute;inset:0;background:url(fd-hero.webp) center 40%/cover;transform:scale(1.1);animation:kb 24s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,28,53,.55),rgba(13,28,53,.35) 35%,rgba(13,28,53,.95))}
+.hero .wrap{position:relative;z-index:2;padding-top:140px;padding-bottom:70px}
+.hero .eyebrow{color:#F6A6D2}
+.hero h1{color:#fff;font-size:clamp(2.6rem,6.4vw,5rem);font-weight:800;letter-spacing:-.02em;margin:1rem 0 .4rem}
+.hero h1 span{display:block;font-size:.55em;font-weight:700;background:linear-gradient(90deg,#F6A6D2,#FFC56E,#9BE07A,#7FC8F5);-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:.3rem}
+.hero p.sub{font-size:clamp(1.05rem,1.6vw,1.3rem);color:rgba(255,255,255,.88);max-width:52ch;margin-top:1rem}
+.pills{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.pills span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(8px);padding:.45rem 1rem;border-radius:999px;font-size:.88rem;font-weight:500}
+/* ficha */
+.ficha{display:grid;grid-template-columns:1.1fr 1fr;gap:4rem;align-items:start}
+.datos{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.dato{background:var(--fondo);border-radius:16px;padding:1.2rem 1.3rem;border-left:4px solid var(--azul)}
+.dato:nth-child(2){border-color:var(--mag)}.dato:nth-child(3){border-color:var(--verde)}.dato:nth-child(4){border-color:var(--nar)}
+.dato small{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);font-weight:600}
+.dato b{font-family:Poppins;color:var(--navy);font-size:1rem;line-height:1.3;display:block;margin-top:.2rem}
+.roles{margin-top:1.4rem;display:grid;gap:.6rem}
+.rol{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-top:1px solid var(--linea);font-size:.95rem}
+.rol span{color:var(--gris)}.rol b{font-family:Poppins;color:var(--navy);text-align:right}
+/* cifras */
+.cifras{background:var(--navy2);color:#fff;padding:80px 0}
+.cf{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.cf div{border-top:3px solid;padding-top:1.2rem}
+.cf div:nth-child(1){border-color:var(--mag)}.cf div:nth-child(2){border-color:var(--nar)}.cf div:nth-child(3){border-color:var(--verde2)}.cf div:nth-child(4){border-color:var(--azul2)}
+.cf b{display:block;font-family:Poppins;font-size:clamp(2.2rem,4.4vw,3.4rem);font-weight:800;line-height:1}
+.cf span{color:rgba(255,255,255,.72);font-size:.95rem}
+/* conferencias */
+.conf{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem}
+.cc{border-radius:22px;overflow:hidden;border:1px solid var(--linea);background:#fff;display:flex;flex-direction:column;transition:.35s var(--ease)}
+.cc:hover{transform:translateY(-6px);box-shadow:0 26px 50px -30px rgba(20,41,74,.45)}
+.cc .top{padding:1.8rem 1.8rem 1.2rem;color:#fff}
+.cc:nth-child(1) .top{background:linear-gradient(135deg,#1F4FA0,var(--azul))}
+.cc:nth-child(2) .top{background:linear-gradient(135deg,#A23376,var(--mag))}
+.cc:nth-child(3) .top{background:linear-gradient(135deg,#2F7A2A,var(--verde))}
+.cc .top small{font-family:Poppins;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;opacity:.85;font-weight:600}
+.cc .top h3{color:#fff;font-size:1.3rem;margin:.5rem 0 .6rem}
+.cc .top p{font-size:.85rem;opacity:.9}
+.cc ul{list-style:none;padding:1.4rem 1.8rem 1.8rem;display:grid;gap:.8rem}
+.cc li{position:relative;padding-left:1.2rem;font-size:.93rem;color:#33415A}
+.cc li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--nar)}
+/* fotos speakers */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:1.4rem}
+.split figure{border-radius:20px;overflow:hidden;position:relative;height:360px}
+.split img{width:100%;height:100%;object-fit:cover}
+.split figcaption{position:absolute;left:0;right:0;bottom:0;padding:2rem 1.2rem .9rem;color:#fff;font-size:.88rem;background:linear-gradient(transparent,rgba(13,28,53,.88))}
+/* asistentes */
+.asis{background:var(--fondo)}
+.as{display:grid;grid-template-columns:1fr 1.2fr;gap:4rem;align-items:center}
+.bars{display:grid;gap:.9rem}
+.bar .lbl{display:flex;justify-content:space-between;font-size:.9rem;margin-bottom:.3rem}
+.bar .lbl b{font-family:Poppins;color:var(--navy)}
+.bar .tr{height:12px;background:#E3E8EF;border-radius:999px;overflow:hidden}
+.bar .tr i{display:block;height:100%;border-radius:999px;width:0;transition:width 1.4s var(--ease)}
+.in .bar .tr i{width:var(--w)}
+.resid{margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.6rem}
+.resid span{background:#fff;border:1px solid var(--linea);border-radius:999px;padding:.4rem .9rem;font-size:.85rem}
+.resid b{font-family:Poppins;color:var(--navy)}
+/* galeria */
+.galeria{background:var(--navy2)}
+.galeria h2{color:#fff}.galeria .lead{color:rgba(255,255,255,.72)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;grid-auto-flow:dense;gap:14px;margin-top:3rem}
+.gal figure{position:relative;border-radius:16px;overflow:hidden}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.gal figure:hover img{transform:scale(1.06)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:2rem 1rem .8rem;color:#fff;font-size:.84rem;font-weight:500;background:linear-gradient(transparent,rgba(13,28,53,.88))}
+.w2{grid-column:span 2}.h2r{grid-row:span 2}
+/* cta */
+.cta{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;text-align:center;padding:100px 0}
+.cta h2{color:#fff;font-size:clamp(1.8rem,3.4vw,2.6rem);margin:.8rem 0 1rem}
+.cta p{color:rgba(255,255,255,.78);max-width:58ch;margin:0 auto 2rem}
+.btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:1rem 1.7rem;border-radius:999px;font-family:Poppins;font-weight:600;font-size:.95rem;text-decoration:none}
+.btn-a{background:var(--verde);color:#fff}.btn-b{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+footer{background:#0A1629;color:rgba(255,255,255,.55);padding:36px 0;font-size:.85rem}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+footer img{height:50px}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+@media(max-width:1000px){.cf{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr;grid-auto-rows:190px}}
+@media(max-width:860px){.ficha,.as,.split{grid-template-columns:1fr;gap:2rem}.conf{grid-template-columns:1fr}section{padding:80px 0}.split figure{height:280px}}
+@media(max-width:560px){.wrap{padding:0 20px}.datos{grid-template-columns:1fr}.nav img{height:42px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.bar .tr i{width:var(--w)}}
+</style>
+</head>
+<body>
+<header id="top"><div class="wrap nav">
+  <a href="/"><img class="lb" src="logo-blanco.png" alt="FODESA"><img class="lc" src="logo.png" alt="FODESA"></a>
+  <a class="back" href="/">← Volver a FODESA</a>
+</div></header>
+
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="eyebrow">Eventos para el desarrollo sostenible</span>
+    <h1>Foro Diversidad<span>«Territorios que nos unen»</span></h1>
+    <p class="sub">Personas, identidades y oportunidades para una Manizales más incluyente.</p>
+    <div class="pills"><span>3 de diciembre de 2026</span><span>Teatro Los Fundadores · Manizales</span><span>Concejo de Manizales</span></div>
+  </div>
+</section>
+<div class="arcoiris" aria-hidden="true"></div>
+
+<section>
+  <div class="wrap ficha">
+    <div class="rv">
+      <span class="eyebrow">El foro</span>
+      <h2 class="h2">La diversidad como motor de desarrollo</h2>
+      <p class="lead">Una mañana de conversación sobre cómo la inclusión de personas, identidades y territorios se convierte en oportunidades de empleo, innovación y competitividad para Manizales y Caldas.</p>
+      <div class="roles">
+        <div class="rol"><span>Entidad promotora</span><b>Concejo de Manizales</b></div>
+        <div class="rol"><span>Operador logístico</span><b>Fundación Megavida</b></div>
+        <div class="rol"><span>Diseño y ejecución</span><b>FODESA</b></div>
+      </div>
+    </div>
+    <div class="datos rv d1">
+      <div class="dato"><small>Fecha</small><b>Jueves 3 de diciembre de 2026</b></div>
+      <div class="dato"><small>Horario</small><b>8:00 a. m. a 12:30 p. m.</b></div>
+      <div class="dato"><small>Lugar</small><b>Salón Olimpia · Centro Cultural y de Convenciones Teatro Los Fundadores</b></div>
+      <div class="dato"><small>Formato</small><b>Tres conferencias, panel y transmisión en vivo</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="cifras">
+  <div class="wrap cf">
+    <div class="rv"><b>187</b><span>registros de asistencia</span></div>
+    <div class="rv d1"><b>72 %</b><span>de los asistentes representan una organización o grupo</span></div>
+    <div class="rv d2"><b>3</b><span>conferencias de alcance nacional</span></div>
+    <div class="rv d3"><b>8</b><span>perfiles de asistentes: comunales, públicos, gremios, medios y más</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="rv" style="max-width:720px">
+      <span class="eyebrow">Las conferencias</span>
+      <h2 class="h2">Tres miradas a la diversidad</h2>
+    </div>
+    <div class="conf">
+      <article class="cc rv">
+        <div class="top"><small>Personas, empresas y territorios</small><h3>Diversidad como motor de desarrollo</h3><p>Felipe Cárdenas · Presidente ejecutivo, Cámara Colombiana de la Diversidad</p></div>
+        <ul>
+          <li>El talento está en toda la sociedad, pero las oportunidades no; la exclusión tiene costos humanos y económicos.</li>
+          <li>La inclusión genera competitividad por tres vías: talento, innovación y mercado.</li>
+          <li>Propuesta para Manizales: apuestas en empleo, compras, turismo y datos, con una hoja de ruta a doce meses.</li>
+        </ul>
+      </article>
+      <article class="cc rv d1">
+        <div class="top"><small>Talentos que transforman</small><h3>Neurodiversidad</h3><p>La Casa de Carlota (Medellín) · Estudio creativo con talento neurodiverso, empresa B certificada</p></div>
+        <ul>
+          <li>Un estudio creativo que integra a personas con síndrome de Down y otras condiciones en diseño y experiencias.</li>
+          <li>Mensaje central: «Síndrome = Talento».</li>
+          <li>Principios de trabajo: empatía, atención activa, conexión y la persona por delante de la condición.</li>
+        </ul>
+      </article>
+      <article class="cc rv d2">
+        <div class="top"><small>Memoria, territorio y futuro</small><h3>Diversidad étnica</h3><p>Mabel Gisela Torres · Exministra de Ciencia, Tecnología e Innovación</p></div>
+        <ul>
+          <li>La diversidad étnica es patrimonio constitucional y una riqueza, no solo folclor.</li>
+          <li>El saber ancestral también es conocimiento: se produce, se valida y se transmite en la comunidad.</li>
+          <li>Casos de bionegocios comunitarios del Pacífico y de política pública para mujeres en la ciencia.</li>
+        </ul>
+      </article>
+    </div>
+    <div class="split">
+      <figure class="rv"><img src="fd-felipe.webp" alt="Conferencia ante el auditorio" loading="lazy"><figcaption>Diálogo directo con un auditorio de perfiles diversos</figcaption></figure>
+      <figure class="rv d1"><img src="fd-panel.webp" alt="Panel de conferencistas" loading="lazy"><figcaption>Panel de conferencistas con la imagen oficial del foro</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="asis">
+  <div class="wrap as">
+    <div class="rv">
+      <span class="eyebrow">Quiénes participaron</span>
+      <h2 class="h2">Un auditorio diverso</h2>
+      <p class="lead">Representantes comunales, entidades públicas, gremios, medios y ciudadanía de Manizales y de otros municipios de Caldas.</p>
+      <div class="resid">
+        <span><b>80 %</b> Manizales urbana</span><span><b>9 %</b> veredas y corregimientos</span><span><b>7 %</b> Villamaría</span><span><b>4 %</b> otros municipios</span>
+      </div>
+    </div>
+    <div class="bars rv d1">
+      <div class="bar"><div class="lbl"><span>Ciudadanía e invitados</span><b>30 %</b></div><div class="tr"><i style="--w:30%;background:var(--mag)"></i></div></div>
+      <div class="bar"><div class="lbl"><span>Ediles y Juntas Administradoras Locales</span><b>27 %</b></div><div class="tr"><i style="--w:27%;background:var(--nar)"></i></div></div>
+      <div class="bar"><div class="lbl"><span>Entidades públicas y corporaciones</span><b>17 %</b></div><div class="tr"><i style="--w:17%;background:#E0B21E"></i></div></div>
+      <div class="bar"><div class="lbl"><span>Juntas de Acción Comunal y líderes comunitarios</span><b>12 %</b></div><div class="tr"><i style="--w:12%;background:var(--verde)"></i></div></div>
+      <div class="bar"><div class="lbl"><span>Gremios, sector privado y cívico</span><b>5 %</b></div><div class="tr"><i style="--w:5%;background:var(--azul)"></i></div></div>
+      <div class="bar"><div class="lbl"><span>Medios de comunicación</span><b>3 %</b></div><div class="tr"><i style="--w:3%;background:#6C4FC2"></i></div></div>
+      <div class="bar"><div class="lbl"><span>Organizaciones sociales, políticas y academia</span><b>3 %</b></div><div class="tr"><i style="--w:3%;background:var(--navy)"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="galeria">
+  <div class="wrap">
+    <div class="rv" style="max-width:700px">
+      <span class="eyebrow" style="color:#F6A6D2">Registro del evento</span>
+      <h2 class="h2">Así se vivió el foro</h2>
+      <p class="lead">Del montaje al cierre: producción audiovisual, transmisión en vivo y un auditorio completo.</p>
+    </div>
+    <div class="gal">
+      <figure class="w2 h2r rv"><img src="fd-cierre.webp" alt="" loading="lazy"><figcaption>Fotografía de cierre con conferencistas, organizadores y asistentes</figcaption></figure>
+      <figure class="h2r rv d1"><img src="fd-backing.webp" alt="" loading="lazy"><figcaption>Imagen oficial del foro en el acceso</figcaption></figure>
+      <figure class="h2r rv d2"><img src="fd-mabel.webp" alt="" loading="lazy"><figcaption>Conferencia sobre diversidad étnica</figcaption></figure>
+      <figure class="w2 rv"><img src="fd-conferencia.webp" alt="" loading="lazy"><figcaption>Contenidos de las conferencias en pantalla LED</figcaption></figure>
+      <figure class="rv d1"><img src="fd-escenario.webp" alt="" loading="lazy"><figcaption>Escenario con la pieza oficial</figcaption></figure>
+      <figure class="rv d2"><img src="fd-pantalla.webp" alt="" loading="lazy"><figcaption>Contenido audiovisual del territorio</figcaption></figure>
+      <figure class="rv"><img src="fd-auditorio.webp" alt="" loading="lazy"><figcaption>Auditorio con aforo completo</figcaption></figure>
+      <figure class="w2 rv d1"><img src="fd-sala.webp" alt="" loading="lazy"><figcaption>Salón Olimpia, Teatro Los Fundadores</figcaption></figure>
+      <figure class="rv d2"><img src="fd-montaje.webp" alt="" loading="lazy"><figcaption>Montaje técnico previo al evento</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <span class="eyebrow" style="color:#9BE07A;justify-content:center">Eventos para el desarrollo sostenible</span>
+    <h2>¿Su entidad prepara un foro o encuentro?</h2>
+    <p>FODESA diseña y opera foros, congresos y encuentros comunitarios que articulan cultura, tecnología y cooperación, de la idea a la evidencia final.</p>
+    <div class="btns"><a class="btn btn-a" href="/#contacto">Hablemos de su evento</a><a class="btn btn-b" href="/">Volver a FODESA</a></div>
+  </div>
+</section>
+
+<footer><div class="wrap"><img src="logo-blanco.png" alt="FODESA"><span>© 2026 FODESA · Foro Diversidad «Territorios que nos unen»</span></div></footer>
+<script>
+const h=document.getElementById('top');addEventListener('scroll',()=>h.classList.toggle('solid',scrollY>40),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
